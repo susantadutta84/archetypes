@@ -2,7 +2,7 @@
 
 # `archetypes`  ⍟  [![NPM version][npm-badge-image]][npm-url]
 
-[![License][license-image]][license-url] [![Dependencies' licenses][fossa-badge-image]][fossa-url] [![NSP Status][nsp-badge-image]][nsp-url] [![Synk Vulnerabilities][snyk-vulnerabilities-badge-image]][offsite-snyk-vulnerabilities-url]<br>[![StackShare][stack-share-badge-image]][stack-share-url] [![Dependency Status][david-dm-badge-image]][daviddm-url] [![devDependencies Status][david-dm-dev-badge-image]][daviddm-dev-url] <br>[![Build Status][travis-badge-image]][travis-url] [![Coverage percentage][coveralls-badge-image]][coveralls-url] [![Codacy quality][codacy-badge-image]][codacy-url]
+[![License][license-image]][license-url] [![Dependencies' licenses][fossa-badge-image]][fossa-url] [![NSP Status][nsp-badge-image]][nsp-url] [![Synk Vulnerabilities][snyk-vulnerabilities-badge-image]][snyk-vulnerabilities-url]<br>[![StackShare][stack-share-badge-image]][stack-share-url] [![Dependency Status][david-dm-badge-image]][daviddm-url] [![devDependencies Status][david-dm-dev-badge-image]][daviddm-dev-url] <br>[![Build Status][travis-badge-image]][travis-url] [![Coverage percentage][coveralls-badge-image]][coveralls-url] [![Codacy quality][codacy-badge-image]][codacy-url]
 
 > ![Quote][quote-left-img] A business archetype is a primordial thing that occurs consistently and universally in business domains and business software systems.
 >
@@ -524,8 +524,8 @@ __*Keep track of `archetypes'` tech-stack with these news and RSS feeds.*__
 
 ### 12.2. Prerequisites
 
- 1. [__`Node.js`__][offsite-nodejs-url]: `commonality/archetypes` product development and delivery requires `Node.js` and its package manager, `npm`.
- 2. [__`markdown-toc`__][offsite-markdown-toc-url] is recommended, but not required, as long as the REAME's table of contents work and accurately reflects header changes.
+ 1. [__`Node.js`__][nodejs-url]: `commonality/archetypes` product development and delivery requires `Node.js` and its package manager, `npm`.
+ 2. [__`markdown-toc`__][markdown-toc-url] is recommended, but not required, as long as the REAME's table of contents work and accurately reflects header changes.
 
 
 ### 12.3. Set up a development environment
@@ -677,11 +677,11 @@ $ git push --follow-tags origin master; npm publish
 ## 14. Style guides
 
 ### 14.1. JavaScript source code
-> [![JavaScript Style Guide][standardjs-badge-image]][offsite-standardjs-url]
+> [![JavaScript Style Guide][standardjs-badge-image]][standardjs-url]
 >
-> Whenever you run `npm test`, `ESLint` will automatically reformat your JavaScript to ensure that all souce code conforms to the [JavaScript Standard Style][offsite-standardjs-url].
+> Whenever you run `npm test`, `ESLint` will automatically reformat your JavaScript to ensure that all souce code conforms to the [JavaScript Standard Style][standardjs-url].
 
-Open a Terminal and run any of these commands to ensure your JavaScript source code meets the [JavaScript Standard Style][offsite-standardjs-url]:
+Open a Terminal and run any of these commands to ensure your JavaScript source code meets the [JavaScript Standard Style][standardjs-url]:
 
 * __Only lint JavaScript source code__ (with `ESLint`):
 ```shell
@@ -762,7 +762,7 @@ You can review all __third-party dependencies' licenses__ on [FOSSA][fossa-url].
 
 ---
 
-[![Code Style Guide for JavaScript][standardjs-badge-image]][offsite-standardjs-url]
+[![Code Style Guide for JavaScript][standardjs-badge-image]][standardjs-url]
 [![Conventional Commits][conventional-commits-badge-image]][conventional-commits-url]
 [![Greenkeeper badge][greenkeeper-badge-image]][greenkeeper-url]
 [![Readme Score][readme-score-badge-image]][readme-score-url]
@@ -824,17 +824,15 @@ Graphic art by [icons8][icons8-license-url].
 [js-api-url]: ./docs/api/archetypes/v1/party/js/README.md
 [license-image]: https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square
 [license-url]: LICENSE
+[markdown-toc-url]: https://github.com/jonschlinkert/markdown-toc
 [mda-book-url]: https://www.amazon.com/Enterprise-Patterns-MDA-Building-Archetype/dp/032111230X
+[nodejs-url]: https://nodejs.org/
 [npm-badge-image]: https://img.shields.io/npm/v/archetypes.svg?style=flat-square
 [npm-scripts-docs-url]: https://docs.npmjs.com/misc/scripts
 [npm-url]: https://npmjs.org/package/archetypes
 [nsp-badge-image]: https://nodesecurity.io/orgs/commonality/projects/3706b82c-bf9a-44f0-9d77-c489b6c11dff/badge?style=flat-square
 [nsp-sign-up-url]: https://nodesecurity.io/signup
 [nsp-url]: https://nodesecurity.io/orgs/commonality/projects/3706b82c-bf9a-44f0-9d77-c489b6c11dff
-[offsite-markdown-toc-url]: https://github.com/jonschlinkert/markdown-toc
-[offsite-nodejs-url]: https://nodejs.org/
-[offsite-snyk-vulnerabilities-url]: https://snyk.io/test/github/commonality/archetypes
-[offsite-standardjs-url]: https://standardjs.com/
 [party-swagger-json-url]: http://api.swindle.net/archetypes/v1/schemas/party/party.swagger.json
 [party-swagger-yaml-url]: http://api.swindle.net/archetypes/v1/schemas/party/party.swagger.yaml
 [pr-url]: /commonality/archetypes/pulls
@@ -847,6 +845,7 @@ Graphic art by [icons8][icons8-license-url].
 [readme-score-url]: http://clayallsopp.github.io/readme-score?url=https://github.com/commonality/archetypes
 [rest-api-image]: ./docs/img/icons8/icon-rest-api.png
 [snyk-vulnerabilities-badge-image]: https://snyk.io/test/github/commonality/archetypes/badge.svg?style=flat-square
+[snyk-vulnerabilities-url]: https://snyk.io/test/github/commonality/archetypes
 [sonarcloud-url]: https://sonarcloud.io
 [stack-share-badge-image]: https://img.shields.io/badge/tech-stack-0690fa.svg?style=flat-square
 [stack-share-news-feed-image]: ./docs/img/tech-stack/icon-news-feed-50.png
@@ -856,6 +855,7 @@ Graphic art by [icons8][icons8-license-url].
 [stack-share-url]: https://stackshare.io/commonality/archetypes
 [standard-version-cut-a-release-url]: https://github.com/conventional-changelog/standard-version#cut-a-release
 [standardjs-badge-image]: https://img.shields.io/badge/code_style-standard-brightgreen.svg?style=flat-square
+[standardjs-url]: https://standardjs.com/
 [swagger-api-docs-url]: ./docs/SWAGGER.md
 [swagger-cli-url]: https://github.com/BigstickCarpet/swagger-cli
 [swagger-codegen-getting-started-url]: https://github.com/swagger-api/swagger-codegen#getting-started
