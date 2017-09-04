@@ -550,8 +550,8 @@ The following CLI [`npm-scripts`][npm-scripts-docs-url] are available to you (as
 | `lint` | `npm run lint:js && npm run lint:swagger:all` |
 | `lint:js` | `eslint . --fix ` |
 | `lint:sonar` | `node_modules/sonar-scanner/bin/sonar-scanner` |
-| `lint:swagger:all` | `npm run lint:swagger:party` |
-| `lint:swagger:party` | `swagger validate schemas/v1/party/party.swagger.json --debug` |
+| `lint:swagger:all` | `npm run lint:swagger:parties` |
+| `lint:swagger:parties` | `swagger validate schemas/v1/parties/parties.yaml --debug` |
 | `prepare` | `npm run security` |
 | `prepublishOnly` | `npm run docs` |
 | `preversion` | `npm run docs` |

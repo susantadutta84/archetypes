@@ -5,6 +5,7 @@
   "coverageDirectory": "./coverage",
   "coveragePathIgnorePatterns": [
     "/generate-docs.js",
+    "/lib/",
     "/node_modules/",
     "/__tests__/__fixtures__/",
     "/__tests__/__mocks__/",
@@ -19,6 +20,7 @@
     }
   },
   "testPathIgnorePatterns": [
+    "/lib/",
     "/__tests__/__fixtures__/",
     "/__tests__/__mocks__/",
     "/__tests__/"
