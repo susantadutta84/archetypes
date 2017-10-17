@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "babel-jest": "21.0.2",
-    "babel-preset-env": "1.6.0",
+    "babel-preset-env": "1.6.1",
     "babelify": "7.3.0",
     "commitplease": "2.7.10",
     "coveralls": "^2.13.1",
