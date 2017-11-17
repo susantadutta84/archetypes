@@ -62,7 +62,7 @@
     "snyk": "1.40.2",
     "sonar-scanner": "3.0.3",
     "standard-version": "4.2.0",
-    "swagger-cli": "1.0.0-beta.2"
+    "swagger-cli": "1.0.1"
   },
   "engines": {
     "node": ">= 6.x"
